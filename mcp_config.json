@@ -1,0 +1,33 @@
+{
+  "mcpServers": {
+    "triliumnext": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "triliumnext-mcp"
+      ],
+      "env": {
+        "TRILIUM_API_URL": "${TRILIUM_API_URL}",
+        "TRILIUM_API_TOKEN": "${TRILIUM_API_TOKEN}",
+        "PERMISSIONS": "${PERMISSIONS}"
+      },
+      "variables": [
+        {
+          "name": "TRILIUM_API_URL",
+          "title": "Trilium ETAPI URL",
+          "description": "Base URL of your TriliumNext ETAPI endpoint (e.g., http://localhost:8080/etapi)"
+        },
+        {
+          "name": "TRILIUM_API_TOKEN",
+          "title": "Trilium ETAPI Token",
+          "description": "ETAPI token generated in TriliumNext under Options -> ETAPI"
+        },
+        {
+          "name": "PERMISSIONS",
+          "title": "Permissions",
+          "description": "Allowed MCP operations: READ;WRITE (default) or READ for audit-only sessions"
+        }
+      ]
+    }
+  }
+}

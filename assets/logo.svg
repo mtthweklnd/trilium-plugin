@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none" role="img" aria-label="Trilium Curator Archivist Seal Logo (Emerald &amp; Amber)">
+  <defs>
+    <!-- Deep botanical emerald seal field -->
+    <linearGradient id="emerald-bg" x1="42" y1="28" x2="214" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#047857" />
+      <stop offset="55%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#022C22" />
+    </linearGradient>
+
+    <!-- Warm amber brass rim gradient -->
+    <linearGradient id="amber-rim" x1="42" y1="28" x2="214" y2="228" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE68A" />
+      <stop offset="48%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+
+    <!-- Luminous emerald trillium petal gradient -->
+    <linearGradient id="petal-grad" x1="128" y1="48" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0" />
+      <stop offset="52%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Deep emerald medallion field -->
+    <radialGradient id="hub-bg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#065F46" />
+      <stop offset="100%" stop-color="#022C22" />
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Hexagonal Archivist Seal (~10% margin baked in) -->
+  <path
+    d="M120 30.6
+       Q128 26 136 30.6
+       L208.6 72.5
+       Q216.6 77.1 216.6 86.3
+       L216.6 169.7
+       Q216.6 178.9 208.6 183.5
+       L136 225.4
+       Q128 230 120 225.4
+       L47.4 183.5
+       Q39.4 178.9 39.4 169.7
+       L39.4 86.3
+       Q39.4 77.1 47.4 72.5
+       Z"
+    fill="url(#emerald-bg)"
+    stroke="url(#amber-rim)"
+    stroke-width="6"
+    stroke-linejoin="round"
+  />
+
+  <!-- Inner Inset Seal Ring (Warm Amber Archival Stamp Frame) -->
+  <path
+    d="M122.5 43.2
+       Q128 40 133.5 43.2
+       L198.2 80.5
+       Q203.7 83.7 203.7 90
+       L203.7 166
+       Q203.7 172.3 198.2 175.5
+       L133.5 212.8
+       Q128 216 122.5 212.8
+       L57.8 175.5
+       Q52.3 172.3 52.3 166
+       L52.3 90
+       Q52.3 83.7 57.8 80.5
+       Z"
+    fill="none"
+    stroke="#FBBF24"
+    stroke-opacity="0.45"
+    stroke-width="2"
+    stroke-dasharray="5 4"
+  />
+
+  <!-- Six Subtle Amber Registration Dots at Inner Vertices -->
+  <g fill="#FDE68A" fill-opacity="0.8">
+    <circle cx="128" cy="40.5" r="2.6" />
+    <circle cx="203.8" cy="84.2" r="2.6" />
+    <circle cx="203.8" cy="171.8" r="2.6" />
+    <circle cx="128" cy="215.5" r="2.6" />
+    <circle cx="52.2" cy="171.8" r="2.6" />
+    <circle cx="52.2" cy="84.2" r="2.6" />
+  </g>
+
+  <!-- Three Subtle Warm Amber Sepals Tucked Between Petals (60°, 180°, 300°) -->
+  <g fill="#D97706" fill-opacity="0.55">
+    <path d="M128 128 L120 82 Q128 73 136 82 Z" transform="rotate(60 128 128)" />
+    <path d="M128 128 L120 82 Q128 73 136 82 Z" transform="rotate(180 128 128)" />
+    <path d="M128 128 L120 82 Q128 73 136 82 Z" transform="rotate(300 128 128)" />
+  </g>
+
+  <!-- Three-Petal Geometric Trillium Emblem (0°, 120°, 240°) -->
+  <g>
+    <!-- Top Petal (0°) -->
+    <g>
+      <path
+        d="M128 52
+           C146 66 157 88 150 110
+           C146 121 137 127 128 128
+           C119 127 110 121 106 110
+           C99 88 110 66 128 52 Z"
+        fill="url(#petal-grad)"
+        stroke="#022C22"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+      />
+      <path d="M128 65 L128 103" stroke="#064E3B" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Bottom-Right Petal (120°) -->
+    <g transform="rotate(120 128 128)">
+      <path
+        d="M128 52
+           C146 66 157 88 150 110
+           C146 121 137 127 128 128
+           C119 127 110 121 106 110
+           C99 88 110 66 128 52 Z"
+        fill="url(#petal-grad)"
+        stroke="#022C22"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+      />
+      <path d="M128 65 L128 103" stroke="#064E3B" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+
+    <!-- Bottom-Left Petal (240°) -->
+    <g transform="rotate(240 128 128)">
+      <path
+        d="M128 52
+           C146 66 157 88 150 110
+           C146 121 137 127 128 128
+           C119 127 110 121 106 110
+           C99 88 110 66 128 52 Z"
+        fill="url(#petal-grad)"
+        stroke="#022C22"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+      />
+      <path d="M128 65 L128 103" stroke="#064E3B" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Central Archivist Medallion with Crisp Warm-Amber '#' Taxonomy Glyph -->
+  <circle cx="128" cy="128" r="24" fill="url(#hub-bg)" stroke="url(#amber-rim)" stroke-width="3.2" />
+
+  <!-- Geometric '#' Glyph (Trilium Labels / Taxonomy) -->
+  <g stroke="#FEF3C7" stroke-width="4" stroke-linecap="round">
+    <line x1="123.5" y1="116" x2="119.5" y2="140" />
+    <line x1="136.5" y1="116" x2="132.5" y2="140" />
+    <line x1="115.5" y1="123" x2="141.5" y2="123" />
+    <line x1="114.5" y1="133" x2="140.5" y2="133" />
+  </g>
+</svg>

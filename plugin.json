@@ -1,0 +1,12 @@
+{
+  "name": "trilium-curator",
+  "displayName": "Trilium Curator",
+  "version": "0.1.0",
+  "description": "Vault-driven TriliumNext curation: controlled taxonomy governance, scoped inbox triage, read-only vault audits, and non-destructive ETAPI guardrails.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Audit my Trilium vault for missing metadata, untitled notes, and unlinked clippings",
+    "Triage my Trilium inbox and propose destinations, titles, and labels",
+    "Bootstrap an #agentPolicy taxonomy note and scan a branch for missing labels"
+  ]
+}
