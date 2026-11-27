@@ -1,5 +1,9 @@
 # Trilium Curator (`trilium-curator`)
 
+<p align="center">
+  <img src="assets/logo.svg" alt="trilium-curator" width="150" />
+</p>
+
 An Antigravity plugin for vault-driven TriliumNext content management, note organization, and maintenance.
 
 Instead of hardcoding folders or tags inside the plugin, **Trilium Curator** reads your vault's own `#agentPolicy` note for controlled `#labels`, `~relations`, managed branches, immutable roots, audit thresholds, and your append-only `#curationLog` note.
